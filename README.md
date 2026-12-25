@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Kashyapji Chauhan 👋
 
-<!--
-**kashyapjichauhan/kashyapjichauhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Information Technology student (2nd year) · Gujarat, India**
 
-Here are some ideas to get you started:
+I'm learning to build real AI applications — using Python and LLM APIs to make tools people can actually use: study assistants, RAG systems and agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- Python (CS50P) · Git & GitHub
+- LLM APIs (Google Gemini) & prompt engineering
+- RAG, embeddings & vector search
+- FastAPI · Docker (next)
+
+### Projects
+- [fitness-website](https://github.com/kashyapjichauhan/fitness-website) — my first web project (HTML/CSS)
+- Smart Study Buddy — AI study app (in progress)
+
+### Connect
+- LinkedIn: linkedin.com/in/kashyapji-chauhan-22782b391
