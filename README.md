@@ -15,4 +15,4 @@ I'm learning to build real AI applications — using Python and LLM APIs to make
 - Smart Study Buddy — AI study app (in progress)
 
 ### Connect
-- LinkedIn: linkedin.com/in/kashyapji-chauhan-22782b391
+- LinkedIn: [linkedin.com/in/kashyapji-chauhan-22782b391](https://www.linkedin.com/in/kashyapji-chauhan-22782b391/)
